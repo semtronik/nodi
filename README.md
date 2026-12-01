@@ -1,5 +1,8 @@
 # Link
 
+Link-LR is preparing its first production run. Get updates:
+[semtronik.com/en/link-lr](https://semtronik.com/en/link-lr#dispo)
+
 ![Link-LR outdoors on a wooden table, showing its Stats screen](link-lr/images/link-lr_exterieur.jpg)
 
 **Link** is a range of tools for embedded developers, built to understand and

@@ -1,5 +1,8 @@
 # Link-LR
 
+Link-LR is preparing its first production run. Get updates:
+[semtronik.com/en/link-lr](https://semtronik.com/en/link-lr#dispo)
+
 **A LoRa traffic analyzer and generator** for embedded developers and IoT
 integrators. It captures what goes through a LoRa channel and puts frames on
 air, to develop, test and validate LoRa equipment and networks (P2P,
@@ -56,11 +59,6 @@ base.
 
 The link margin is the SNR above the lowest the spreading factor can
 demodulate: 10 dB and more is good, 3 to 10 dB fair, below 3 dB poor.
-
-## Availability
-
-Not on sale yet. Planned price and email sign-up:
-[semtronik.com/en/link-lr](https://semtronik.com/en/link-lr).
 
 ## Open source
 
