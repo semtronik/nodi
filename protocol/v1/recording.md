@@ -1,6 +1,6 @@
 # Recording
 
-What a Link-LR keeps of what its radio sees, and the format it keeps it
+What a Nodi-LR keeps of what its radio sees, and the format it keeps it
 in. The same lines travel live over USB (see [protocol.md](protocol.md)):
 one format, one parser, whether the app is reading a device or a file.
 
@@ -8,7 +8,7 @@ one format, one parser, whether the app is reading a device or a file.
 
 - **Always on.** Recording starts at power-up and never stops. There is no
   start or stop control.
-- **The device is the memory.** Link Studio keeps nothing between two
+- **The device is the memory.** Nodi Studio keeps nothing between two
   openings: on connection it reads what the device holds. Whatever must
   outlive the device's capacity is exported to a file.
 - **Bounded, oldest first out.** Recordings take at most 4 MiB of the data
@@ -101,7 +101,7 @@ gain belong to the profile like the rest:
 
 | Field | Type | Content |
 |---|---|---|
-| `name` | string | Profile name: `Profile 1` to `Profile 3` for the base profiles, whatever the device's language; the name given by Link Studio for an imported one |
+| `name` | string | Profile name: `Profile 1` to `Profile 3` for the base profiles, whatever the device's language; the name given by Nodi Studio for an imported one |
 | `region` | string | `EU868` or `US915` |
 | `freq_hz` | int | Carrier |
 | `sf` | int | Spreading factor, 5 to 12 |

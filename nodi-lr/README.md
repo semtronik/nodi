@@ -1,6 +1,6 @@
-# Link-LR
+# Nodi-LR
 
-Link-LR is preparing its first production run. Get updates:
+Nodi-LR is preparing its first production run. Get updates:
 [semtronik.com/en/link-lr](https://semtronik.com/en/link-lr#dispo)
 
 **A LoRa traffic analyzer and generator** for embedded developers and IoT
@@ -9,10 +9,10 @@ air, to develop, test and validate LoRa equipment and networks (P2P,
 Meshtastic, LoRaWAN) at every stage of their life.
 
 It works on its own: touch screen, battery, permanent recording. Plugged into
-a laptop, [Link Studio](https://github.com/semtronik/link-studio) reads its
+a laptop, [Nodi Studio](https://github.com/semtronik/nodi-studio) reads its
 recordings at length, decodes them and keeps them.
 
-![Link-LR on a desk, receiving a LoRa node, with Link Studio on the laptop behind](images/link-lr_bureau.jpg)
+![Nodi-LR on a desk, receiving a LoRa node, with Nodi Studio on the laptop behind](images/nodi-lr_bureau.jpg)
 
 ## What it does
 
@@ -21,20 +21,20 @@ recordings at length, decodes them and keeps them.
   error, incomplete frame.
 - **Frame detail** — the measurements taken on each frame, and its bytes.
 - **Transmit** — a test frame from the device, with the settings of the
-  selected profile; any payload, or any received frame again, from Link
+  selected profile; any payload, or any received frame again, from Nodi
   Studio.
 - **Stats** — the current session in figures, frames sorted by margin.
 - **Recording** — always on: everything received and sent is kept, and read
-  back in Link Studio.
+  back in Nodi Studio.
 
 <p>
-  <img src="images/link-lr_ecran-journal_x4.png" width="49%" alt="Log screen: frames with time, interval, length, RSSI and SNR colored by margin; an invalid header as its own row">
-  <img src="images/link-lr_ecran-stats_x4.png" width="49%" alt="Stats screen: a 28-minute session, 72 receptions sorted by SNR margin, 14 errors">
+  <img src="images/nodi-lr_ecran-journal_x4.png" width="49%" alt="Log screen: frames with time, interval, length, RSSI and SNR colored by margin; an invalid header as its own row">
+  <img src="images/nodi-lr_ecran-stats_x4.png" width="49%" alt="Stats screen: a 28-minute session, 72 receptions sorted by SNR margin, 14 errors">
 </p>
 
 ## Specifications
 
-![Inside, cover off: the base board with the ESP32-S3, the LoRa module plugged on top, the 18650 cell below](images/link-lr_interieur.jpg)
+![Inside, cover off: the base board with the ESP32-S3, the LoRa module plugged on top, the 18650 cell below](images/nodi-lr_interieur.jpg)
 
 The base board carries the processor, display, power and battery; the LoRa
 module plugs on top of it. Another module makes another product on the same
@@ -64,9 +64,9 @@ demodulate: 10 dB and more is good, 3 to 10 dB fair, below 3 dB poor.
 
 | | Repository | License |
 |---|---|---|
-| Firmware | [`link-firmware`](https://github.com/semtronik/link-firmware) | GPL-3.0 |
-| Hardware | [`link-hardware`](https://github.com/semtronik/link-hardware) | CERN-OHL-S v2 |
-| Desktop app | [`link-studio`](https://github.com/semtronik/link-studio) | MIT |
+| Firmware | [`nodi-firmware`](https://github.com/semtronik/nodi-firmware) | GPL-3.0 |
+| Hardware | [`nodi-hardware`](https://github.com/semtronik/nodi-hardware) | CERN-OHL-S v2 |
+| Desktop app | [`nodi-studio`](https://github.com/semtronik/nodi-studio) | MIT |
 | Protocol and recording format | [`protocol/v1`](../protocol/v1) | MIT |
 
 _LoRa® is a registered trademark of Semtech Corporation._

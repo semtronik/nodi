@@ -1,7 +1,7 @@
 # Protocol
 
-How a Link device and Link Studio talk over USB. Written from the
-Link-LR firmware. `tools/link_rec.py` in link-firmware drives the
+How a Nodi device and Nodi Studio talk over USB. Written from the
+Nodi-LR firmware. `tools/nodi_rec.py` in nodi-firmware drives the
 recording and profile commands from a command line.
 
 ## Transport
@@ -35,14 +35,14 @@ app knows the stream is complete, not merely paused.
 
 ## Platform commands
 
-Common to every Link product.
+Common to every Nodi product.
 
 ### `get_version`
 
 Reply: `ack` with `product`, `model`, `version`, `build_date`.
 
-`product` is `"Link"` on every product of the range. `model` names the
-product, and with it the interface module: `"Link-LR"`.
+`product` is `"Nodi"` on every product of the range. `model` names the
+product, and with it the interface module: `"Nodi-LR"`.
 
 ### `get_time`
 
@@ -100,9 +100,9 @@ is at most 6 KiB, so a chunk is at most 4 KiB before base64.
 The screen as it is displayed, streamed: `begin` with `width`, `height`,
 `format` (`"rgb565be"`) and `size` (bytes), then one
 `{"type":"screenshot","seq":<n>,"data":"<base64>"}` per 3072 bytes, then
-`end` with `count` and `crc32` (CRC-32 of the whole frame). On Link-LR:
+`end` with `count` and `crc32` (CRC-32 of the whole frame). On Nodi-LR:
 320 × 240, 153600 bytes in 50 lines. For documentation and support;
-`tools/link_screenshot.py` in link-firmware saves it as PNG.
+`tools/nodi_screenshot.py` in nodi-firmware saves it as PNG.
 
 | Error `msg` | Meaning |
 |---|---|
@@ -122,7 +122,7 @@ session (reason `reboot_cmd`).
 | `confirm` | Must be `"erase"`; anything else is refused |
 
 The device as it left the bench, firmware aside. `ack`, then half a
-second later the clock is left unset, the product's own data (Link-LR:
+second later the clock is left unset, the product's own data (Nodi-LR:
 every recording), the event log and every setting are erased, and the
 device restarts on its first-start setup. Nothing is recorded of it:
 there is nowhere left to record it.
@@ -134,7 +134,7 @@ behind a confirmation.
 |---|---|
 | `confirm must be "erase"` | `confirm` missing or wrong; nothing erased |
 
-## Link-LR commands
+## Nodi-LR commands
 
 Every radio setting belongs to the selected profile, whose object is the
 `profile` of the `session` line ([recording.md](recording.md)).
