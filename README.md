@@ -1,7 +1,7 @@
 # Nodi
 
 Nodi-LR is preparing its first production run. Get updates:
-[semtronik.com/nodi-lr](https://semtronik.com/nodi-lr)
+[crowdsupply.com/semtronik/nodi-lr](https://www.crowdsupply.com/semtronik/nodi-lr)
 
 ![Nodi-LR outdoors on a wooden table, showing its Stats screen](nodi-lr/images/nodi-lr_exterieur.jpg)
 

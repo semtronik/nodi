@@ -1,7 +1,7 @@
 # Nodi-LR
 
 Nodi-LR is preparing its first production run. Get updates:
-[semtronik.com/nodi-lr](https://semtronik.com/nodi-lr)
+[crowdsupply.com/semtronik/nodi-lr](https://www.crowdsupply.com/semtronik/nodi-lr)
 
 **A LoRa traffic analyzer and generator** for embedded developers and IoT
 integrators. It captures what goes through a LoRa channel and puts frames on
